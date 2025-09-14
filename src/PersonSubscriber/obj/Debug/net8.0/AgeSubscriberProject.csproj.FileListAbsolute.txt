@@ -1,0 +1,5 @@
+C:\Users\rita_\Documents\VismaProject\src\AgeSubscriber\obj\Debug\net8.0\AgeSubscriberProject.csproj.AssemblyReference.cache
+C:\Users\rita_\Documents\VismaProject\src\AgeSubscriber\obj\Debug\net8.0\AgeSubscriberProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rita_\Documents\VismaProject\src\AgeSubscriber\obj\Debug\net8.0\AgeSubscriberProject.AssemblyInfoInputs.cache
+C:\Users\rita_\Documents\VismaProject\src\AgeSubscriber\obj\Debug\net8.0\AgeSubscriberProject.AssemblyInfo.cs
+C:\Users\rita_\Documents\VismaProject\src\AgeSubscriber\obj\Debug\net8.0\AgeSubscriberProject.csproj.CoreCompileInputs.cache

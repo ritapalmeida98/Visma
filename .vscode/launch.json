@@ -1,0 +1,10 @@
+{
+  "name": ".NET Core Test Debug",
+  "type": "coreclr",
+  "request": "launch",
+  "preLaunchTask": "build",
+  "program": "${workspaceFolder}/tests/Integration/bin/Debug/net8.0/IntegrationTests.dll",
+  "args": [],
+  "cwd": "${workspaceFolder}/tests/Integration",
+  "console": "internalConsole"
+}

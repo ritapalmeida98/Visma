@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "DAKF1/9ZoQhncp2bjjqlGbq+fjT2KTERAPoX4jVUHFhMi4WUPXG+Uqe4sIO6SThnhllBiQIzvdBluBvs9gOuGw==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\rita_\\Documents\\VismaProject\\VismaProject.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\rita_\\.nuget\\packages\\confluent.kafka\\2.11.1\\confluent.kafka.2.11.1.nupkg.sha512",
+    "C:\\Users\\rita_\\.nuget\\packages\\librdkafka.redist\\2.11.1\\librdkafka.redist.2.11.1.nupkg.sha512"
+  ],
+  "logs": []
+}

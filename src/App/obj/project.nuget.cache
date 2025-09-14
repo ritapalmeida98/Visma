@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "Xtbd2qZbjDB1d/1F4qlIElYqcoyrpdGdSt6OMdlhOJW/8L3PZ/Og6tqsBEcdhRq/6w7+NXKQzqltFes1+MsUGg==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\rita_\\Documents\\VismaProject\\src\\App\\App.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\rita_\\.nuget\\packages\\confluent.kafka\\2.11.1\\confluent.kafka.2.11.1.nupkg.sha512",
+    "C:\\Users\\rita_\\.nuget\\packages\\librdkafka.redist\\2.11.1\\librdkafka.redist.2.11.1.nupkg.sha512",
+    "C:\\Users\\rita_\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\9.0.9\\microsoft.extensions.dependencyinjection.9.0.9.nupkg.sha512",
+    "C:\\Users\\rita_\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.9\\microsoft.extensions.dependencyinjection.abstractions.9.0.9.nupkg.sha512"
+  ],
+  "logs": []
+}
